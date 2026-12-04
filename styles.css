@@ -19,7 +19,7 @@ img{display:block;max-width:100%;}
 .wordmark{font-family:Manrope,sans-serif;font-size:24px;line-height:1;font-weight:800;letter-spacing:-.07em;color:var(--navy);white-space:nowrap;}
 .wordmark-icon{width:28px;height:28px;display:grid;place-items:center;font-size:28px;color:#1770de;margin-right:9px;}
 .wordmark-dot,.footer-logo span{color:#1594eb;}
-.wordmark-sub{font-family:"DM Sans",sans-serif;font-size:10px;font-weight:700;letter-spacing:.15em;color:#8994a8;border-left:1px solid #d6dce7;padding-left:15px;margin-left:15px;line-height:18px;}
+.wordmark-sub{font-family:"DM Sans",sans-serif;font-size:10px;font-weight:700;letter-spacing:.15em;color:#617089;border-left:1px solid #d6dce7;padding-left:15px;margin-left:15px;line-height:18px;}
 .desktop-nav{display:flex;align-items:center;margin-left:auto;}
 .desktop-nav a{font-size:13px;font-weight:700;color:#5d687c;position:relative;white-space:nowrap;transition:color .2s;}
 .desktop-nav a:hover,.desktop-nav a.active{color:var(--blue);}
@@ -848,3 +848,8 @@ a.device-mockup:focus-visible{outline:3px solid #64b5f9;outline-offset:5px;}
   .mobile-nav .mobile-original-link:hover{background:#104cae;color:#fff}
   .mobile-nav .mobile-original-link .behance-mark{background:rgba(255,255,255,.17)}
 }
+
+/* WCAG AA: retain the existing blue and slate palette. */
+.original-case-link > .behance-mark[aria-hidden="true"] { background: #316ac4; }
+.footer-grid > div:nth-child(1) > p { color: #626f82; }
+.table-wrap:focus-visible { outline: 2px solid #316ac4; outline-offset: 3px; }
